@@ -49,8 +49,8 @@
                 "id": 35732214,
                 "language": "Swift",
                 "license": "MIT",
-                "last_commit": "2026-11-29T12:22:47Z",
-                "open_issues": 525,
+                "last_commit": "2026-12-02T06:40:32Z",
+                "open_issues": 527,
                 "owner": "realm",
                 "repo": "SwiftLint",
                 "stars": 19809,
@@ -330,7 +330,7 @@
             "open_issues": 37,
             "owner": "vsouza",
             "repo": "awesome-ios",
-            "stars": 54164,
+            "stars": 54176,
             "topics": [
               "apple-swift",
               "arkit",
@@ -402,8 +402,8 @@
                 "id": 43347873,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-11-30T00:52:31Z",
-                "open_issues": 61,
+                "last_commit": "2026-12-02T02:22:17Z",
+                "open_issues": 56,
                 "owner": "danger",
                 "repo": "danger",
                 "stars": 5699,
@@ -444,8 +444,8 @@
             "id": 129699403,
             "language": "Elixir",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T11:54:09Z",
-            "open_issues": 307,
+            "last_commit": "2026-12-02T18:18:51Z",
+            "open_issues": 306,
             "owner": "tuist",
             "repo": "tuist",
             "stars": 5871,
@@ -491,7 +491,7 @@
                 "open_issues": 20,
                 "owner": "ReactiveX",
                 "repo": "RxSwift",
-                "stars": 24625,
+                "stars": 24626,
                 "topics": [
                   "functional",
                   "ios",
@@ -664,7 +664,7 @@
                 "open_issues": 0,
                 "owner": "krzysztofzablocki",
                 "repo": "Inject",
-                "stars": 3497,
+                "stars": 3498,
                 "topics": [
                   "hot-reload",
                   "ios",
@@ -723,7 +723,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:55:14.469Z",
+    "last_updated": "2026-12-02T18:19:10.250Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesome iOS & Swift stuff!!",
